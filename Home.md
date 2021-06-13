@@ -1,5 +1,3 @@
-Welcome to the Pandas-Profiling-Project wiki!
-# Pandas Profiling
-### _**How to install**_
-
-
+`Welcome to the Pandas-Profiling-Project wiki!`
+`# Pandas Profiling`
+`## **_hello_**
