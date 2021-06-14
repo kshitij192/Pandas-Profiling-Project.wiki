@@ -47,6 +47,8 @@ Average record size in memory<br/>
 ## Pandas profiling disadvantages
 The main disadvantage of pandas profiling is its use with large datasets. With the increase in the size of the data the time to generate the report also increases a lot.
 
+**_For more reference visit:https://pandas-profiling.github.io/pandas-profiling/docs/master/rtd/_**
+
 
 
  
