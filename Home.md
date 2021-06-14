@@ -42,7 +42,7 @@ Average record size in memory<br/>
 **Most frequent values**<br/>
 **Histogram**<br/>
 **Extreme Values**:minimum and maximum five values<br/>
-**Correlations**: Spearman,Pearson,Kendall matrices,Phik<br/>
+**Correlations**: Spearman,Pearson,Kendall,Phik<br/>
 **Missing values matrix,count,heatmap**<br/>
 ## Pandas profiling disadvantages
 The main disadvantage of pandas profiling is its use with large datasets. With the increase in the size of the data the time to generate the report also increases a lot.
