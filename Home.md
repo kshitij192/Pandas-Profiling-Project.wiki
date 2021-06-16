@@ -41,14 +41,31 @@ We can also select a sample of data to generate a profile report.For example-to 
 Average record size in memory<br/>
 **Essentials**: type,unique values,missing values,infinite<br/>
 **Quantile statistics**: minimum value,5th percentile,Q1,median,Q3,95th percentile,maximum,range,interquartile range<br/>
-**Descriptive statistics**: mean,standard deviation,variance,sum,median absolute deviation,coefficient of variation,kurtosis,skewness<br/>
+**Descriptive statistics**: mean,median,standard deviation,variance,sum,median absolute deviation,coefficient of variation,kurtosis,skewness<br/>
 **Most frequent values**<br/>
 **Histogram**<br/>
 **Extreme Values**:minimum and maximum five values<br/>
 **Correlations**: Spearman,Pearson,Kendall,Phik<br/>
-**Missing values matrix,count,heatmap**<br/>
+**Missing values matrix,count,heatmap,dendrogram**<br/>
 
-Meanings of some of the important terms in report:
+Meanings of some of the important terms in profile report:
+
+* **Range**-It is the difference between highest and lowest value.
+* **Mean**-It is the average of the dataset.
+* **Median**-It is the middle of the set of numbers.
+* **Mode**-Frequently or mostly occuring numbers in the dataset.
+* **Median Absolute Deviation(MAD)**-It is a robust(they are not affected by very high or low value) measure of how spread out a set of data is.take the It is absolute value of the difference between the value and the median.
+* **Standard Deviation**-It is a measure of dispersion of observations within a data set about mean.
+* **Variance**-It is the numerical value, which describes how variable the observations are about mean.
+* **95th percentile**-It is a number that is greater than 95% of the numbers in a given set or It is the highest value left when the top 5% of a numerically sorted set of collected data is discarded.Percentiles can be calculated using the formula n = (P/100) x N, where P = percentile, N = number of values in a data set.
+* **Coefficient of variation(CV)**-It shows the extent of variability in relation to the mean of the population.It is the ratio of standard deviation to the mean.The higher the coefficient of variation, the greater the level of dispersion around the mean.
+* **Interquartile range(IQR)**-It describes the middle 50% of values when ordered from lowest to highest.To find the interquartile range (IQR), ​first find the median (middle value) of the lower and upper half of the data. These values are quartile 1 (Q1=25th percentile) and quartile 3 (Q3=75th percentile).Q2(=50th percentile) is the median of the dataset.
+* **Skewness**-It is the tendency of a distribution that determines its symmetry about the mean.Types-Positive skewed and Negative skewness.
+* **Kurtosis**- It means the measure of the sharpness of the peak of probablity distribution curve.
+* **Dendrogram**-It is a branching diagram that represents the relationships of similarity among a group of entities.
+* **Heatmap**-It is a graphical representation of data that uses a system of color-coding to represent different values.
+* **Correlation**-It is a statistical measure that expresses the extent to which two variables are linearly related.
+* ****
 
 
 So,here we are going to analyse about the various information about covid-19 in India and can get a wonderful results through pandas-profiling package. 
