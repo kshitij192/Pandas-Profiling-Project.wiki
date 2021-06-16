@@ -46,7 +46,7 @@ Average record size in memory<br/>
 **Histogram**<br/>
 **Extreme Values**:minimum and maximum five values<br/>
 **Correlations**: Spearman,Pearson,Kendall,Phik<br/>
-**Missing values matrix,count,heatmap,dendrogram**<br/>
+**Missing values matrix,distinct count,heatmap,dendrogram**<br/>
 
 Meanings of some of the important terms in profile report:
 
@@ -64,9 +64,11 @@ Meanings of some of the important terms in profile report:
 * **Kurtosis**- It means the measure of the sharpness of the peak of probablity distribution curve.
 * **Dendrogram**-It is a branching diagram that represents the relationships of similarity among a group of entities.
 * **Heatmap**-It is a graphical representation of data that uses a system of color-coding to represent different values.
-* **Correlation**-It is a statistical measure that expresses the extent to which two variables are linearly related.
-* ****
-
+* **Correlation**-It is a statistical measure that expresses the extent to which two variables are linearly related.The value of the correlation coefficient varies between +1 and -1.As the correlation coefficient value goes towards 0, the relationship between the two variables will be weaker. The direction of the relationship is indicated by the sign of the coefficient; a + sign indicates a positive relationship and a - sign indicates a negative relationship.
+* **Pearson's r Correlation**-The Pearson's correlation coefficient(r) is a measure of linear correlation between two variables.It's value lies between -1 and +1, -1 indicating total negative linear correlation, 0 indicating no linear correlation and 1 indicating total positive linear correlation.
+* **Spearman's ρ Correlation**-The Spearman's rank correlation coefficient (ρ) is a measure of monotonic correlation between two variables, and is therefore better in catching nonlinear monotonic correlations than Pearson's r.
+* **Kendall's τ Correlation**- The Kendall rank correlation coefficient (τ) measures ordinal association between two variables.
+* **Phik(φk) Correlation**-Phik (φk) is a new and practical correlation coefficient that works consistently between categorical, ordinal and interval variables, captures non-linear dependency and reverts to the Pearson correlation coefficient in case of a bivariate normal input distribution.
 
 So,here we are going to analyse about the various information about covid-19 in India and can get a wonderful results through pandas-profiling package. 
 ## Conclusion
