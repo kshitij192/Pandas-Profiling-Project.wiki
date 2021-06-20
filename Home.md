@@ -1,4 +1,13 @@
 # Pandas Profiling
+## Contributors
+**Kshitij Kumar<br/>**
+**Khelawan Singh<br/>**
+**Lokesh Khande<br/>**
+
+![](https://camo.githubusercontent.com/8a45c0936d6113b12b7b32942f448270eda8f714665ba8629f36c291f0ccd5fd/68747470733a2f2f70616e6461732d70726f66696c696e672e6769746875622e696f2f70616e6461732d70726f66696c696e672f646f63732f6173736574732f6c6f676f5f6865616465722e706e67)
+
+
+### Introduction
 Pandas profiling is an open source Python module with which we can quickly do an exploratory data analysis(EDA) with just a few lines of code. Besides, if this is not enough to convince us to use this tool, it also generates interactive reports in web format that can be presented to any person.In short, what pandas profiling does is save us all the work of visualizing and understanding the distribution of each variable. It generates a report with all the information easily available.Pandas allows importing data from various file formats such as CSV, JSON, Microsoft Excel.<br/>
 
 **Exploratory Data Analysis**-In statistics, exploratory data analysis is an approach of analyzing data sets to summarize their main characteristics, often using statistical graphics and other data visualization methods. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task.<br/>
@@ -47,6 +56,8 @@ Average record size in memory<br/>
 **Extreme Values**:minimum and maximum five values<br/>
 **Correlations**: Spearman,Pearson,Kendall,Phik<br/>
 **Missing values matrix,distinct count,heatmap,dendrogram**<br/>
+
+![](https://camo.githubusercontent.com/3392724b4472de56f2d73463174aea97aa51af30fba50ec0e87273d39a496b3d/68747470733a2f2f70616e6461732d70726f66696c696e672e6769746875622e696f2f70616e6461732d70726f66696c696e672f646f63732f6d61737465722f6173736574732f696672616d652e676966)
 
 Meanings of some of the important terms in profile report:
 
