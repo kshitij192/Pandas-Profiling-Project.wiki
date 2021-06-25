@@ -40,6 +40,12 @@ Syntax-<br/>
 `profile = ProfileReport(df, minimal=True)`<br/>
 `profile.to_file("CovidIndia.html")`<br/>
 
+For large datsets we can also take samples of the data.<br/>
+Syntax-<br/>
+
+`sample=covidindia.sample(1000)`
+`profile=df.profile_report(minimal=True)`
+
 We can also select a sample of data to generate a profile report.For example-to select the first n rows of data if actual data is too large.
 ## Analysis of Profile Report-Here we are going to learn almost everything about profile report.
 
