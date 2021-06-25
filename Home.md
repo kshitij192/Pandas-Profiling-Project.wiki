@@ -43,7 +43,7 @@ Syntax-<br/>
 For large datsets we can also take samples of the data.<br/>
 Syntax-<br/>
 
-`sample=covidindia.sample(1000)`
+`sample=covidindia.sample(1000)`<br/>
 `profile=df.profile_report(minimal=True)`
 
 We can also select a sample of data to generate a profile report.For example-to select the first n rows of data if actual data is too large.
