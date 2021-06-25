@@ -89,7 +89,7 @@ Hence pandas-profiling is a good package but it cannot be used to solve all the 
 The profile report is written in HTML and CSS, which means pandas-profiling requires a modern browser.
 We need Python 3 to run this package.
 
-**_For more reference visit:https://pandas-profiling.github.io/pandas-profiling/docs/master/rtd/_**
+**_For more reference visit:https://pandas-profiling.github.io/pandas-profiling/docs/master/rtd/pages/introduction.html_**
 
 
 
